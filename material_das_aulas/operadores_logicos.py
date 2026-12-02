@@ -4,6 +4,7 @@
 #  São fundamentais em programação, matemática discreta e eletrônica digital.
 # 
 #              operador     | simbolo   |     descrição
+#          ----------------------------------------------------------------------------------------
 #                and        |    &&     |    Verifica se ambas as condições são verdadeiras 
 #                or         |    ||     |    Verifica se pelo menos uma das condições é verdadeira
 #                not        |    !      |    verifica se a condição é falsa (negação)

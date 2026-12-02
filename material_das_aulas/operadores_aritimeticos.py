@@ -2,6 +2,7 @@
 # OPERADORES ARITIMÉTICOS SÃO UTILIZADOS PARA REALIZAR OPERAÇÕES MATEMÁTICAS.
 #  
 #            Operador    | Descrição
+#    --------------------------------------
 #               +        | Adição
 #               -        | Subtração
 #               *        | Mutiplicação
