@@ -9,10 +9,10 @@
 #
 #  1 - Escolha um conjunto de dados de entrada (valores concretos, não genéricos).
 #  2 - Monte uma tabela com uma coluna para cada variável e uma coluna para a linha/comando executado.
-#  3 Execute linha por linha, manualmente, como se você fosse o computador:
+#  3 - Execute linha por linha, manualmente, como se você fosse o computador:
 #
 #       Leia as entradas e atribua às variáveis.
-#       Atualize os valores a cada atribuição ou operação.É
+#       Atualize os valores a cada atribuição ou operação.
 #       Respeite a ordem e as condições (if, while, for).
 #
 #  4 - Anote cada mudança de valor na tabela.
@@ -30,6 +30,7 @@ media = soma / 2
 print(media)
 
 # Linha	    |     Comando	     |   a	 |   b	 |    soma	 |  media
+#--------------------------------------------------------------------------
 #    1      |  a = 5	         |   5	 |   –	 |     –	 |    –
 #    2	    |  b = 3	         |   5	 |   3	 |     –	 |    –
 #    3	    |  soma = a + b	     |   5	 |   3	 |     8	 |    –

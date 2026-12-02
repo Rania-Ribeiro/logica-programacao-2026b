@@ -7,9 +7,11 @@
 print("==================================================")
 print("Calculando a media final do semetre letivo")
 print("==================================================")
+
 prova1 = float(input("Digite a nota da primeira prova: "))
 prova2 = float(input("Digite a nota da segunda prova: "))
 trabalho = float(input("Digite a nota do trabalho: "))
+
 print("==================================================")
 
 media_ponderada = (prova1 * 2 + prova2 * 3 + trabalho * 4) / (2 + 3 + 4)
