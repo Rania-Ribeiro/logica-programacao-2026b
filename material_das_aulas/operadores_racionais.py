@@ -4,6 +4,7 @@
 #a fim de saber se esta comparação é verdadeira ou falsa. Conheça alguns operadores:
 #
 #              operador    |     descrição
+#       ---------------------------------------------
 #                ==        |       igual a
 #                !=        |       diferente de 
 #                <         |       menor que
@@ -16,7 +17,7 @@ numero2 = 5
 numero3 = 8
 numero4 = 8
 
-relacao1 = numero1 == numero2 
+relacao1 = numero1 == numero2
 relacao2 = numero3 != numero4
 relacao3 = numero1 < numero2
 relacao4 = numero3 > numero4
@@ -31,3 +32,4 @@ print(f" {numero3} > {numero4} é {relacao4}     |  foi verificado se o primeiro
 print(f" {numero1} <= {numero2} é {relacao5}     |  foi verificado se o primeiro numero é menor ou igual ao segundo")
 print(f" {numero3} >= {numero4} é {relacao6}     |  foi verificado se o primeiro numero é maior ou igual ao segundo")
 print("===================================================================================================")
+ 
