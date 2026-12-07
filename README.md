@@ -30,8 +30,8 @@
 
 | Pasta | Conteúdo |
 | :--- | :--- |
-| [📂 exercicios-praticos](./exercicios_praticos) | Primeiros códigos em Python |
-| [📂 material_das-aulas](./material_das_aulas) | Listas, dicionários e tuplas |
+| [📂 exercicios_praticos](./exercicios_praticos) | Primeiros códigos em Python |
+| [📂 material_das_aulas](./material_das_aulas) | Listas, dicionários e tuplas |
 
 ## Conteúdos abordados
 
