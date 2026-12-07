@@ -16,3 +16,55 @@
 - Compreender estruturas de entrada e saída de dados.
 - Aplicar estruturas condicionais e de repetição.
 - Desenvolver a capacidade de análise e decomposição de problemas computacionais.
+
+## Tecnologias Utilizadas
+
+| Tecnologia | Função |
+| :--- | :--- |
+| **Python 3** | Desenvolvimento dos exercícios |
+| **Git** | Controle de versão |
+| **GitHub** | Armazenamento e organização do repositório |
+| **Markdown** | Estruturação da documentação |
+
+## Estrutura do Repositório
+
+| Pasta | Conteúdo |
+| :--- | :--- |
+| [📂 exercicios-basicos](./exercicios-basicos) | Primeiros códigos em Python |
+| [📂 estruturas-de-dados](./estruturas-de-dados) | Listas, dicionários e tuplas |
+
+## Conteúdos abordados
+
+- Variáveis e tipos de dados.
+- Entrada e saída de informações.
+- Operadores aritméticos.
+- Operadores relacionais.
+- Operadores lógicos.
+- Estruturas condicionais.
+- Estruturas de repetição.
+
+> [!NOTE]
+> Esta seção será atualizada conforme o avanço dos estudos.
+
+## Execução dos exercícios
+
+### Pré-requisitos
+Para rodar os scripts deste repositório, você precisa ter o **Python 3** instalado em sua máquina. 
+* Caso ainda não tenha, faça o download na [página oficial do Python](https://python.org).
+
+### Passo a passo
+1. Abra o terminal (ou prompt de comando) na pasta onde o arquivo `.py` está salvo.
+2. Execute o comando abaixo substituindo `nome_do_arquivo.py` pelo nome do exercício desejado:
+
+```bash
+python3 nome_do_arquivo.py
+```
+> [!TIP]
+> No **Windows**, caso o comando `python3` não seja reconhecido, tente executar apenas com `python nome_do_arquivo.py`.
+>
+
+## Considerações
+
+<p align="justify"> Este repositório possui caráter acadêmico e tem como propósito registrar o desenvolvimento progressivo dos conhecimentos relacionados à lógica de programação, permitindo a consulta, revisão e evolução das atividades realizadas ao longo da disciplina. </p>
+
+
