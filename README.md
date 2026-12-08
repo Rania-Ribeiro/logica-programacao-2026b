@@ -3,6 +3,15 @@
 <p align="justify"> Este repositório tem como finalidade documentar e organizar as atividades acadêmicas desenvolvidas no âmbito do estudo de Lógica de Programação, utilizando a linguagem Python como ferramenta de aprendizagem. </p>
 <p align="justify"> O conteúdo contempla materiais de estudo, exemplos práticos e exercícios desenvolvidos ao longo da disciplina, constituindo um registro do processo de aprendizagem e da aplicação dos conceitos fundamentais da programação.</p>
 
+# Materiais 
+
+- [Lógica de programação para
+iniciantes:
+a base para construção de
+algoritmos - Editora Contemporânea (2025) ](https://revistacontemporanea.com/wp-content/uploads/2025/03/DIAG-Contemporanea-LOGICA-DE-PROGRAMACAO-PARA-INICIANTES-1.pdf)
+- [Logica de programação - Curso em video (2014)](https://youtube.com/playlist?list=PLHz_AreHm4dmSj0MHol_aoNYCSGFqvfXV&si=lmm0C3hnmWdQOHIO)
+
+
 ## Objetivo geral
 
 <p align="justify"> Desenvolver conhecimentos fundamentais de lógica de programação por meio do estudo de conceitos computacionais e da resolução de problemas utilizando a linguagem Python. </p>
